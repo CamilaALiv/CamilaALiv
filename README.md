@@ -1,10 +1,12 @@
 <h1 align="center">Hello 👋, I am Camila,</h1>
 
-Welcome to my Data Analytics Portfolio!
+### Welcome to my portfolio!
 
-I'm a data analyst who is currently studying and gaining experience using various tools and technologies to collect, organize, and analyze data in order to inform business decisions. Currently, my focus of study includes Python, SQL, Excel, and Power BI.
+I'm a Data Analyst with experience in Business Intelligence, data automation, and analytics, working primarily with SQL, Python, and Power BI.
 
-In this portfolio, I will showcase projects that I am building during my studies to demonstrate my skills and progress in Data Analytics and related topics.
+Here, I share projects covering different stages of the data lifecycle, from data extraction and transformation to modeling, analysis, and visualization.
+
+I'm currently pursuing an MBA in Data Science, AI, and Analytics at USP/ESALQ.
 
 - 📫 You can find me: **aliv.camis@gmail.com**
 
